@@ -1,0 +1,66 @@
+# visual studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# build outputs
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# intermediate files
+*.obj
+*.pch
+*.pdb
+*.ipch
+*.idb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.iobj
+*.ipdb
+
+# compiled executables and drivers
+*.exe
+*.sys
+*.dll
+*.lib
+*.exp
+
+# visual studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# rider
+.idea/
+*.sln.iml
+
+# vs code
+.vscode/
+
+# windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# claude code
+.claude/
